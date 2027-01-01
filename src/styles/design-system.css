@@ -1,0 +1,92 @@
+/* Astrova: performance-led typography, twenty-six individual surfaces, and responsive motion. */
+:root{--heading:"Astrova Display","Space Grotesk",Arial,sans-serif;--body:"Astrova Text",Inter,Arial,sans-serif;--mint:#9bf7d9;--blue:#8ebcff;--violet:#b0a2fb;--ink:#102039;--muted:#bacbe2}
+body,button,input,select,textarea{font-family:var(--body)}
+h1,h2,h3,h4,h5,h6, .stat strong,.metric-tile>strong,.rating-surface>b,.stage-number,.planner-range,.roadmap-tabs button>span{font-family:var(--heading)}
+h1,h2{font-weight:700;letter-spacing:-.052em;line-height:1.03}
+h3,h4{font-weight:700;letter-spacing:-.035em;line-height:1.18}
+.section h2,.section-intro h2,.split h2{font-size:clamp(40px,5.05vw,75px);line-height:1.035;letter-spacing:-.05em}
+.hero h1{font-family:var(--heading);font-size:clamp(58px,6.55vw,94px);line-height:1.015;letter-spacing:-.057em}
+.hero-desc{font-family:var(--body);line-height:1.65}
+p,li{font-family:var(--body)}.section p{line-height:1.68}
+.eyebrow,.smallhead,.tag{font-family:var(--body);font-weight:700;letter-spacing:.115em}
+.btn,.nav nav,.cap>b,.simple-link,.brand-pause,.comparison-controls button{font-family:var(--body)}
+.btn{letter-spacing:-.014em;font-weight:700}
+main>section{--section-edge:#acccfc18;border-top:1px solid var(--section-edge)}
+main>section.hero{border-top:0}
+/* Each surface uses a separate composition, a restrained shared palette, and a clear contrast level. */
+main>section.hero{background:radial-gradient(ellipse at 78% 18%,#234858 0%,#0d1c2e 42%,#060a13 85%)}
+#proof{background:linear-gradient(112deg,#101f31 0%,#0c1421 47%,#152a30 100%);--section-edge:#5af0bb38;padding-top:24px}
+main>.brands{background:radial-gradient(ellipse at 50% 105%,#132b34 0%,#0a131e 43%,#080c16 72%);--section-edge:#7ee7d51c}
+#testimonials{background:radial-gradient(ellipse at 72% -18%,#31416f 0%,#152540 42%,#0b1526 81%),#0d1c2e;--section-edge:#a8c9fc37}
+#results{background:radial-gradient(ellipse at 4% 73%,#1d4f4d 0%,#153338 33%,#0c202d 65%,#0a1524 100%);--section-edge:#8de4cd3c}
+#trial{background:radial-gradient(ellipse at 82% 18%,#e6dcffb0,transparent 48%),radial-gradient(ellipse at 2% 90%,#8ceccca8,transparent 58%),linear-gradient(120deg,#edfdf5,#d9f3fa 57%,#b8c8f6);--section-edge:#ddffff}
+#case-studies{background:repeating-linear-gradient(90deg,#a8a6ff09 0 1px,transparent 1px 86px),radial-gradient(ellipse at 78% 0%,#343267 0%,#171d3c 44%,#0c1324 84%);--section-edge:#b7b4ff3b}
+#lead-planner{background:radial-gradient(ellipse at 15% 50%,#d5f7ec,#e5efff 60%,#c2dbf6);--section-edge:#fbffff;padding-block:clamp(64px,7vw,112px)}
+#lead-planner .planner-intro{background:linear-gradient(155deg,#fff,#e1f2ef);color:#162941;border:1px solid #fff;box-shadow:0 20px 55px #173b6020}
+#lead-planner .planner-intro h2 em{background:linear-gradient(110deg,#116c5d,#334ba6);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+#lead-planner .planner-intro .eyebrow,#lead-planner .planner-intro .simple-link{color:#256c74}
+#lead-planner .planner-intro p{color:#3b5368}
+#services{background:radial-gradient(ellipse at 20% 50%,#1b4753,#142d45 43%,#0b172b 81%);--section-edge:#8feceb33}
+#process{background:linear-gradient(0deg,#0d1725 1%,transparent 35%),radial-gradient(ellipse at 90% 15%,#1e3751,transparent 52%),#080d19;--section-edge:#a0bbff28}
+#seo{background:radial-gradient(ellipse at 7% 12%,#eafff6 0%,transparent 53%),radial-gradient(ellipse at 99% 99%,#cbd2f4,transparent 55%),linear-gradient(145deg,#effbf8,#dbe7f9);--section-edge:#fff}
+#work{background:radial-gradient(ellipse at 50% 60%,#24434a 0%,#142534 35%,#090f1a 71%);--section-edge:#79c7d333}
+#websites{background:linear-gradient(150deg,#fdfefe 5%,#eef3fb 45%,#d9e0f0 100%);--section-edge:#fff}
+#advertising{background:radial-gradient(ellipse at 90% 14%,#403c71 0%,#242644 34%,#131b30 66%,#0e1425 100%);--section-edge:#a09aeb40}
+#creative{background:radial-gradient(ellipse at 85% 67%,#d5d0f6 0%,transparent 52%),linear-gradient(110deg,#f6f4ff,#e9eefc 56%,#dce5f9);--section-edge:#fff}
+#automation{background:repeating-linear-gradient(135deg,#7df1c908 0 1px,transparent 1px 24px),radial-gradient(ellipse at 12% 68%,#254c51 0%,#13343d 40%,#0c222c 89%);--section-edge:#74d3c747}
+#why{background:radial-gradient(ellipse at 90% 75%,#214a66 0%,#172d4f 37%,#101a32 73%);--section-edge:#88c5ff33}
+#strategy{background:linear-gradient(130deg,#1c2b49 0%,#101e33 57%,#233956 100%);--section-edge:#b4cbff2d}
+main>.support{background:linear-gradient(115deg,#c5f4e6,#ecfbf6 50%,#d7e6ff);--section-edge:#f4ffff}
+#about{background:radial-gradient(ellipse at 21% 60%,#28444a 0%,#182d37 42%,#101d2b 82%);--section-edge:#8dd6c830}
+main>.fit{background:radial-gradient(ellipse at 85% 10%,#284675,transparent 58%),linear-gradient(125deg,#0d182c,#1b2b4b 70%,#142138);--section-edge:#a9bfff30}
+main>.pain{background:radial-gradient(ellipse at 85% 42%,#3b2d56 0%,#252340 35%,#131c2d 71%);--section-edge:#baabf93c}
+#industries{background:radial-gradient(ellipse at 50% -25%,#215562 0%,#122d40 40%,#0b1c2a 77%);--section-edge:#91e5db32}
+#resources{background:linear-gradient(125deg,#fdfefe,#e6f3fb 52%,#e1e8fa);--section-edge:#fff}
+#faq{background:radial-gradient(ellipse at 0% 0%,#e2dafa,transparent 50%),linear-gradient(145deg,#f1eff8,#dddff0 88%);--section-edge:#fff}
+#contact{background:radial-gradient(ellipse at 90% 6%,#b4c4ff 0%,transparent 55%),radial-gradient(ellipse at 8% 88%,#85e5cc,transparent 64%),linear-gradient(125deg,#cff9e9 0%,#c5eafa 60%,#e3d9fc);--section-edge:#f1ffff}
+footer{background:linear-gradient(160deg,#101e2e,#080d17 75%)}
+#websites h2 em,#creative h2 em,#resources h2 em,#faq h2 em{background:linear-gradient(110deg,#13695e 0%,#325cae 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+#contact .eyebrow{color:#235c63}
+#resources .blog-grid a{background:#fff}
+#faq .questions details{background:#ffffffc4}
+
+/* Intentional interaction design. Hover, keyboard focus, press and reduced-motion states. */
+a,button,summary,input[type=range],select{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #87d7f0;outline-offset:4px}
+.light a:focus-visible,.light button:focus-visible,.light summary:focus-visible,#seo a:focus-visible,#trial a:focus-visible,#contact a:focus-visible{outline-color:#215f96}
+.btn{position:relative;isolation:isolate;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,border-color .25s,color .25s;will-change:auto}
+.btn:before{content:"";position:absolute;pointer-events:none;z-index:1;inset:0;background:linear-gradient(118deg,transparent 28%,#fff8 49%,transparent 70%);transform:translateX(-120%);transition:transform .65s cubic-bezier(.2,.75,.3,1)}
+.btn:hover:before,.btn:focus-visible:before{transform:translateX(120%)}
+.btn:active{transform:scale(.98)!important}
+.btn.black:hover{background:linear-gradient(120deg,#23465d,#285c82);box-shadow:0 10px 32px #29486b3f;color:#fff}
+.btn.outline:hover{border-color:#9bf7d9;box-shadow:0 8px 24px #8df2df28}
+.nav nav>a,.dropbtn,.dropmenu a,.simple-link,.cap>b,.view-work,.footer a,.brand-pause,.comparison-controls button,.rating-surface{transition:color .22s,background .22s,border-color .22s,box-shadow .22s,transform .22s}
+.nav nav>a:not(.btn):hover,.dropbtn:hover,.dropmenu a:hover{color:#9cf9df;text-shadow:0 0 20px #72e6da5e}
+.simple-link:hover,.view-work:hover,.cap:hover>b{color:#a7ffe4;text-decoration-thickness:2px;text-underline-offset:5px}
+.light .simple-link:hover,#lead-planner .planner-intro .simple-link:hover,#seo .simple-link:hover{color:#174e89}
+.cap,.testimonial-card,.metric-tile,.metric-context,.review-feature,.review-stack article,.paid-card,.blog-grid a,.client-link,.brand-tile,.advantage-grid article,.creative-grid article,.stat,.stat-copy,.planner-card,.planner-intro,.fit-grid>div:last-child,.contact-panel,.strategy-table>div,.pain-list>div{transition:translate .28s cubic-bezier(.2,.7,.2,1),border-color .28s,box-shadow .28s,background-color .28s,transform .28s;transform-origin:center}
+.questions details,.questions summary{transition:background .23s,border-color .23s,color .23s,box-shadow .23s}
+.questions details[open]{border-color:#5ba49e99;box-shadow:0 8px 26px #516d9819}
+.questions summary:hover{color:#215f75}
+.comparison-controls button:hover{background:#d6e4f4;border-color:#6387a5}
+.comparison-controls button:last-child:hover{background:#c1f3d6;border-color:#5fb98b}
+.brand-pause:hover{color:#b6ffe7;background:#213e47}
+.roadmap-tabs button:hover>span{box-shadow:0 0 0 6px #9cf8dc1a,0 0 28px #a0f4e24f; border-color:#b5f9e5}
+input[type=range]:hover{cursor:ew-resize}
+select:hover{border-color:#92e9d8}
+@media(hover:hover) and (pointer:fine){
+.btn:hover{transform:translateY(-4px);box-shadow:0 12px 35px #89f1e239}
+.cap:hover,.testimonial-card:hover,.metric-tile:hover,.metric-context:hover,.review-feature:hover,.review-stack article:hover,.paid-card:hover,.blog-grid a:hover,.client-link:hover,.advantage-grid article:hover,.creative-grid article:hover,.stat:hover,.stat-copy:hover,.planner-card:hover,.fit-grid>div:last-child:hover,.contact-panel:hover{translate:0 -4px;border-color:#92d9dd88;box-shadow:0 20px 50px #0004,0 0 22px #7ddccd13}
+.light .blog-grid a:hover,.light .creative-grid article:hover,#contact .contact-panel:hover,#lead-planner .planner-intro:hover{box-shadow:0 18px 40px #2b50752e;border-color:#89b8bb}
+.brand-tile:hover{translate:0 -2px;border-color:#a3e8dc80;box-shadow:0 8px 18px #9cf2db1e}
+.rating-surface:hover{transform:translateY(-3px);border-color:#9ee9d6;box-shadow:0 14px 34px #0005}
+.strategy-table>div:not(.strategy-head):hover{background-color:#2a435d}
+.pain-list>div:hover{translate:3px 0;border-color:#9da8e069}
+.questions details:hover{background:#fff;box-shadow:0 6px 18px #5072a019}
+}
+@media(max-width:1050px){.hero h1{font-size:clamp(54px,7.4vw,81px)}}
+@media(max-width:740px){.hero h1{font-size:clamp(37px,9.7vw,62px);letter-spacing:-.052em}.section h2,.section-intro h2,.split h2{font-size:clamp(36px,8.75vw,56px)}.section p{line-height:1.62}.hero-desc{line-height:1.6}.section-intro>p{font-size:16px}#lead-planner{padding-block:65px}#proof{padding-top:17px}.btn{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.btn:before{display:none}.btn,.cap,.testimonial-card,.metric-tile,.metric-context,.review-feature,.review-stack article,.paid-card,.blog-grid a,.client-link,.brand-tile,.advantage-grid article,.creative-grid article,.stat,.stat-copy,.planner-card,.planner-intro,.fit-grid>div:last-child,.contact-panel,.strategy-table>div,.pain-list>div{transition:none!important;translate:none!important}.btn:hover,.rating-surface:hover,.btn:active{transform:none!important}}
+body.motion-off .btn:before{display:none}
+body.motion-off .btn,body.motion-off .rating-surface,body.motion-off .cap,body.motion-off .testimonial-card,body.motion-off .metric-tile,body.motion-off .metric-context,body.motion-off .review-feature,body.motion-off .review-stack article,body.motion-off .paid-card,body.motion-off .blog-grid a,body.motion-off .client-link,body.motion-off .brand-tile,body.motion-off .advantage-grid article,body.motion-off .creative-grid article,body.motion-off .stat,body.motion-off .stat-copy,body.motion-off .planner-card,body.motion-off .planner-intro,body.motion-off .fit-grid>div:last-child,body.motion-off .contact-panel,body.motion-off .strategy-table>div,body.motion-off .pain-list>div{translate:none!important}
+body.motion-off .btn:hover,body.motion-off .rating-surface:hover{transform:none!important}

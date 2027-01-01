@@ -1,0 +1,13 @@
+---
+import { img } from '../lib/assets.js';
+import brands from '../data/brands.json';
+---
+<section class="brands" aria-label="Trusted by automotive businesses"><div class="container"><div class="brand-heading"><div class="smallhead">Trusted by automotive businesses</div><button type="button" class="brand-pause" aria-pressed="false" aria-label="Pause client logo animation">Pause animation</button></div><div class="brand-viewport"><div class="brand-track">
+{[false, true].map((copy) => (
+  <div class="brand-group" aria-hidden={copy ? 'true' : undefined}>
+    {brands.map((b) => (
+      <div class={['brand-tile', b.extra].filter(Boolean).join(' ')}><img src={img(b.file)} alt={copy ? '' : b.name} width={b.width} height={b.height} decoding="async" loading={b.lazy ? 'lazy' : undefined} /></div>
+    ))}
+  </div>
+))}
+</div></div></div></section>

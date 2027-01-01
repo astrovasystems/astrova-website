@@ -1,0 +1,86 @@
+[
+  {
+    "video": "/videos/testimonial-1.mp4",
+    "poster": "poster1.webp",
+    "name": "Oren",
+    "business": "Dream Car Customs",
+    "note": "Client video testimonial"
+  },
+  {
+    "video": "/videos/testimonial-2.mp4",
+    "poster": "poster2.webp",
+    "name": "Ryan",
+    "business": "Shade-EZ",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-3.mp4",
+    "poster": "poster3.webp",
+    "name": "Wiley",
+    "business": "Triple Threat Tinting",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-5.mp4",
+    "poster": "poster5.webp",
+    "name": "Jeremy",
+    "business": "Legends Auto Spa",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-6.mp4",
+    "poster": "poster6.webp",
+    "name": "Kareem",
+    "business": "Blackout Customs",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-7.mp4",
+    "poster": "poster7.webp",
+    "name": "Willy",
+    "business": "Elite Tint Specialist",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-8.mp4",
+    "poster": "poster8.webp",
+    "name": "Kurt",
+    "business": "East End Auto Kicks",
+    "note": "Originally recorded during his Tint World affiliation."
+  },
+  {
+    "video": "/videos/testimonial-9.mp4",
+    "poster": "poster9.webp",
+    "name": "John",
+    "business": "Tint Shop in California",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-10.mp4",
+    "poster": "poster10.webp",
+    "name": "Jared",
+    "business": "Wraptors Kingston",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-11.mp4",
+    "poster": "poster11.webp",
+    "name": "Joshua",
+    "business": "Got Tint",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-12.mp4",
+    "poster": "poster12.webp",
+    "name": "Nicholas",
+    "business": "Southside Mobile Detail and Tint",
+    "note": ""
+  },
+  {
+    "video": "/videos/testimonial-13.mp4",
+    "poster": "poster13.webp",
+    "name": "Charles",
+    "business": "Island Breeze Tint",
+    "note": ""
+  }
+]

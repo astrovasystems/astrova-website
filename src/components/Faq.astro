@@ -1,0 +1,6 @@
+---
+import faq from '../data/faq.json';
+---
+<section class="section light faq" id="faq"><div class="container faq-grid"><div><span class="eyebrow">FAQ</span><h2>Your questions.<br><em>Answered.</em></h2><p>Everything starts with understanding your business and your goals.</p><a class="simple-link" href="#contact">Contact our team</a></div><div class="questions">
+{faq.map((item) => <details><summary>{item.q}</summary><p>{item.a}</p></details>)}
+</div></div></section>

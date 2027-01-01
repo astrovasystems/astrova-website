@@ -1,0 +1,8 @@
+---
+import { img } from '../lib/assets.js';
+const { video, poster, name, business, note } = Astro.props;
+---
+<article class="testimonial-card">
+  <video data-video={video} poster={img(poster)} controls preload="none" playsinline aria-label={`Video testimonial from ${name}, ${business}`}></video>
+  <div><b>{name}</b><span>{business}</span>{note && <small>{note}</small>}</div>
+</article>

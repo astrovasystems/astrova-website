@@ -1,0 +1,31 @@
+---
+import { img } from '../lib/assets.js';
+---
+<section class="section split-section showcase-seo" id="seo">
+  <div class="container split align">
+    <figure class="map-comparison" aria-labelledby="grid-title">
+      <div class="comparison-header">
+        <div><span class="map-google-mark">G</span><div><b id="grid-title">Google Maps ranking visibility</b><small>Actual ranking grid screenshots</small></div>
+      </div><span class="grid-live-dot">Before / After</span></div>
+      <div class="comparison-map" id="ranking-comparison" style="--reveal:50%"><img class="grid-before-img" src={img('portfolio/map-before.webp')} alt="Before: red, gray and scattered green local ranking positions across the map" width="886" height="627" loading="lazy"><div class="grid-after-clip"><img class="grid-after-img" src={img('portfolio/map-after.webp')} alt="After: green local ranking positions, mostly position 1, across the map" width="963" height="592" loading="lazy"></div><span class="grid-label grid-label-before">BEFORE</span><span class="grid-label grid-label-after">AFTER</span><div class="grid-divider" aria-hidden="true">
+      </div><span class="grid-handle" aria-hidden="true"><svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10l-6 6 6 6M20 10l6 6-6 6"/></svg></span><input id="grid-reveal" class="grid-reveal" type="range" min="0" max="100" value="50" aria-label="Compare before and after ranking grids; drag left for more green" aria-valuetext="50 percent after"></div>
+      <div class="comparison-controls"><button type="button" data-grid-value="100">Before</button><span>Drag left to reveal the after grid</span><button type="button" data-grid-value="0">After</button></div>
+      <figcaption class="comparison-caption">
+      <div><i class="before-dot"></i> Lower visibility <i class="after-dot"></i> Top ranking positions</div><small>Individual results vary. Screenshots supplied by Astrova Systems.</small></figcaption>
+    </figure>
+    <div><span class="eyebrow">LOCAL SEO & GOOGLE MAPS</span><h2>Local SEO for<br><em>detailers &amp; tint shops.</em></h2>
+      <p>Local SEO helps customers discover your shop when they search for services in your area, such as ceramic tint, auto detailing or PPF installation. We investigate your existing visibility and optimize the business profile, service pages and technical search foundation.</p>
+      <ul class="checklist">
+        <li>Google Business Profile optimization</li>
+        <li>Local keyword research and competitor analysis</li>
+        <li>On-page and technical SEO, including internal linking</li>
+        <li>Service and location page optimization</li>
+        <li>Local citations, authority and review strategy</li>
+        <li>Ranking tracking and performance monitoring</li>
+      </ul>
+      <div class="ai-note">
+        <h3>Visibility beyond traditional search</h3>
+        <p>AI-powered search relies on accessible, reliable information. Clear service descriptions, consistent business details, real customer evidence and a crawlable website can help search systems understand and reference your business. Inclusion is not guaranteed.</p>
+    </div><a class="btn black" href="/services/local-seo/">Explore local SEO</a></div>
+  </div>
+</section>

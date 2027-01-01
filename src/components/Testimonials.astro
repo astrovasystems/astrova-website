@@ -1,0 +1,12 @@
+---
+import TestimonialCard from './TestimonialCard.astro';
+import testimonials from '../data/testimonials.json';
+---
+<section class="section testimonials screening" id="testimonials"><div class="container"><div class="section-intro"><div><span class="eyebrow">CLIENT TESTIMONIALS</span><h2>Hear it from the<br><em>shop owners.</em></h2></div><p>Discover what it's like to work with Astrova through the experiences of the automotive businesses we support.</p></div><div class="testimonial-grid screening-grid">
+{testimonials.slice(0, 4).map((t) => <TestimonialCard {...t} />)}
+</div>
+<details class="testimonial-more"><summary>Watch all {testimonials.length} client testimonials <span aria-hidden="true">+</span></summary>
+<div class="testimonial-grid">
+{testimonials.slice(4).map((t) => <TestimonialCard {...t} />)}
+</div></details>
+<div class="under-row"><a class="btn black" href="#contact">Book a strategy call</a><a class="simple-link" href="https://maps.app.goo.gl/efTJtVeNpPoGZwUF8">Google reviews</a></div></div></section>

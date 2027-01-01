@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output and caches
+dist/
+.astro/
+.netlify/
+.cache/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+.mcp.json
+*.pem
+*.key
+
+# Reference design, old site copy and test tools (local only)
+/reference/
+
+# Test output
+/screenshots/
+/test-results/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editor, OS and local agent settings
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Keep in Git: CLAUDE.md, PROJECT_MEMORY.md, package.json, package-lock.json

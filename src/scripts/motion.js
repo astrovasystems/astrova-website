@@ -1,0 +1,12 @@
+(() => {
+ const root=document.body, toggle=document.querySelector('.motion-toggle'), motionQuery=matchMedia('(prefers-reduced-motion: reduce)'), pointerQuery=matchMedia('(pointer: fine)');
+ let paused=motionQuery.matches;
+ const setPaused=(value)=>{paused=value;root.classList.toggle('motion-off',paused);toggle.textContent=paused?'Enable motion':'Pause motion';toggle.setAttribute('aria-pressed',String(paused));if(paused){root.style.setProperty('--hero-x','0px');root.style.setProperty('--hero-y','0px')}};
+ setPaused(paused);toggle.addEventListener('click',()=>setPaused(!paused));
+ motionQuery.addEventListener('change',e=>setPaused(e.matches));
+ const hero=document.querySelector('.hero');hero.addEventListener('pointermove',e=>{if(paused||!pointerQuery.matches)return;const r=hero.getBoundingClientRect(); root.style.setProperty('--hero-x',((e.clientX-r.left)/r.width-.5)*14+'px'); root.style.setProperty('--hero-y',((e.clientY-r.top)/r.height-.5)*9+'px')},{passive:true});
+ hero.addEventListener('pointerleave',()=>{root.style.setProperty('--hero-x','0px');root.style.setProperty('--hero-y','0px')});
+ if(pointerQuery.matches) document.querySelectorAll('.cap,.project,.industry-grid article,.metric-tile,.blog-grid a').forEach(card=>{card.addEventListener('pointermove',e=>{if(paused)return;const r=card.getBoundingClientRect();card.style.setProperty('--tilt-y',((e.clientX-r.left)/r.width-.5)*5+'deg');card.style.setProperty('--tilt-x',(.5-(e.clientY-r.top)/r.height)*5+'deg')},{passive:true});card.addEventListener('pointerleave',()=>{card.style.setProperty('--tilt-x','0deg');card.style.setProperty('--tilt-y','0deg')})});
+ if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){if(!paused)e.target.classList.add('motion-appear');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('main .section-intro,main .split>div,main .trial-layout>div,main .founder-copy,main .contact-grid>div').forEach(e=>observer.observe(e));}
+ const meter=document.querySelector('.scroll-meter');let scheduled=false;const update=()=>{scheduled=false;const range=document.documentElement.scrollHeight-innerHeight;meter.style.transform='scaleX('+Math.min(1,Math.max(0,range>0?scrollY/range:0))+')'};window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(update)}},{passive:true});window.addEventListener('resize',update);update();
+})();

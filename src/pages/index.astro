@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import ProofStrip from '../components/ProofStrip.astro';
+import ClientLogos from '../components/ClientLogos.astro';
+import Testimonials from '../components/Testimonials.astro';
+import GoogleReviews from '../components/GoogleReviews.astro';
+import Trial from '../components/Trial.astro';
+import Performance from '../components/Performance.astro';
+import BudgetPlanner from '../components/BudgetPlanner.astro';
+import Services from '../components/Services.astro';
+import Process from '../components/Process.astro';
+import LocalSeo from '../components/LocalSeo.astro';
+import Portfolio from '../components/Portfolio.astro';
+import WebsiteDesign from '../components/WebsiteDesign.astro';
+import PaidAds from '../components/PaidAds.astro';
+import VideoCreative from '../components/VideoCreative.astro';
+import Automation from '../components/Automation.astro';
+import WhyAstrova from '../components/WhyAstrova.astro';
+import Strategy from '../components/Strategy.astro';
+import Support from '../components/Support.astro';
+import Founder from '../components/Founder.astro';
+import GoodFit from '../components/GoodFit.astro';
+import Problem from '../components/Problem.astro';
+import Industries from '../components/Industries.astro';
+import Resources from '../components/Resources.astro';
+import Faq from '../components/Faq.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import faq from '../data/faq.json';
+import { homeSchema } from '../lib/schema.js';
+---
+<BaseLayout
+  title="Auto Detailing & Window Tint Marketing Agency | Astrova Systems"
+  description="Grow your detailing, window tint, PPF or ceramic coating business with Astrova Systems. Local SEO, Google Ads, Meta Ads, custom websites and CRM automation."
+  socialDescription="Digital marketing for detailers and film installers across the USA. Local SEO, ads, websites and lead automation."
+  schema={homeSchema(faq)}
+>
+  <Header />
+  <main id="top">
+    <Hero />
+    <ProofStrip />
+    <ClientLogos />
+    <Testimonials />
+    <GoogleReviews />
+    <Trial />
+    <Performance />
+    <BudgetPlanner />
+    <Services />
+    <Process />
+    <LocalSeo />
+    <Portfolio />
+    <WebsiteDesign />
+    <PaidAds />
+    <VideoCreative />
+    <Automation />
+    <WhyAstrova />
+    <Strategy />
+    <Support />
+    <Founder />
+    <GoodFit />
+    <Problem />
+    <Industries />
+    <Resources />
+    <Faq />
+    <Contact />
+  </main>
+  <Footer />
+</BaseLayout>

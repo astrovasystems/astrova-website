@@ -1,0 +1,15 @@
+---
+import { img } from '../lib/assets.js';
+import clients from '../data/clients.json';
+---
+<section class="section dark portfolio-section actual-work" id="work"><div class="container"><div class="section-intro"><div><span class="eyebrow">OUR CLIENT WEBSITES</span><h2>Real websites.<br><em>Built for your industry.</em></h2></div><p>Explore five websites created by Astrova Systems for automotive businesses across the United States. From detailing and window tint to paint protection and auto glass, each website reflects the shop’s own brand, services and local market.</p></div><div class="client-stage" aria-label="Five real client websites displayed as three-dimensional browser mockups"><div class="client-stage-glow" aria-hidden="true"></div><div class="client-wall">
+{clients.map((c) => (
+  <a class={`client-panel client-panel-${c.slug}`} href={c.url} target="_blank" rel="noopener noreferrer" aria-label={c.label}><div class="client-frame"><div class="client-browser"><span></span><span></span><span></span><small>{c.name}</small></div><div class="client-screens"><img src={img(`portfolio/${c.slug}-hero.webp`)} alt={`${c.name} homepage hero`} width="1000" height="695" loading="lazy" /><img src={img(`portfolio/${c.slug}-detail.webp`)} alt={`${c.name} website content section`} width="1000" height="635" loading="lazy" /></div></div><span class="client-hover">View live website ↗</span></a>
+))}
+</div></div>
+<div class="client-links">
+{clients.map((c) => (
+  <a class="client-link" href={c.url} target="_blank" rel="noopener noreferrer"><span>{c.city}</span><h3>{c.name}</h3><small>{c.service}</small><i aria-hidden="true">↗</i></a>
+))}
+</div>
+<div class="portfolio-cta"><p>See the live websites to experience the design, original content and service navigation.</p><a class="btn" href="#contact">Discuss your new website</a></div></div></section>

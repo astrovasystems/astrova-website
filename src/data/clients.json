@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "leeway",
+    "url": "https://leewayglass.com/",
+    "label": "Visit LeeWay Auto Glass in Davenport, FL",
+    "name": "LeeWay Auto Glass",
+    "city": "Davenport, FL",
+    "service": "Auto glass & windshield replacement"
+  },
+  {
+    "slug": "legends",
+    "url": "https://legendsautospacolumbia.com/",
+    "label": "Visit Legends Auto Spa in Columbia, MO",
+    "name": "Legends Auto Spa",
+    "city": "Columbia, MO",
+    "service": "Auto detailing & paint protection"
+  },
+  {
+    "slug": "mrtint",
+    "url": "https://mrtint-pgh.com/",
+    "label": "Visit Mr. Tint in Pittsburgh, PA",
+    "name": "Mr. Tint",
+    "city": "Pittsburgh, PA",
+    "service": "Window tinting & auto restyling"
+  },
+  {
+    "slug": "southside",
+    "url": "https://southsidetintdetail.com/",
+    "label": "Visit South Side Detail And Tint in Houma, LA",
+    "name": "South Side Detail And Tint",
+    "city": "Houma, LA",
+    "service": "Window tinting & detailing"
+  },
+  {
+    "slug": "onestop",
+    "url": "https://www.onestoptintstart.com/",
+    "label": "Visit OneStop Tint & Start in North Brunswick, NJ",
+    "name": "OneStop Tint & Start",
+    "city": "North Brunswick, NJ",
+    "service": "Window tint & vehicle upgrades"
+  }
+]
